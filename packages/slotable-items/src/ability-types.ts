@@ -47,10 +47,8 @@ export interface AbilityCatalogEntry {
   /**
    * Logical name into `@trembus/animation-catalog` (e.g. `"combat.melee.punchLeft"`).
    *
-   * Resolved at runtime via `getAnimation(animationId)?.assetId`. Previously this
-   * field held a raw `"rbxassetid://N"` string; as of taxonomy.yaml v1.3.0 + the
-   * animation-catalog package, abilities reference animations symbolically so they
-   * survive re-uploads (asset IDs change; logical names don't).
+   * Resolve with `getAnimation(animationId)?.assetId`. A stable logical name
+   * allows the underlying asset ID to change after a new upload.
    *
    * For animations not yet catalogued, a raw `rbxassetid://` is still tolerated
    * but discouraged — runtime code should fall back to direct ID only when

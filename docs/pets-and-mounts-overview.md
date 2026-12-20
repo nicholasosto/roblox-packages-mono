@@ -319,7 +319,7 @@ Active selection is just a GUID pointer into the owned arrays.
 
 ---
 
-## 8 · Brain-informed safeguards baked in
+## 8 · Runtime safeguards
 
 | Concern | What the package does |
 |---|---|
@@ -346,5 +346,4 @@ If either of those should be inside the package, raise it — both are small add
 ## Reference
 
 - Source: [`packages/pets-and-mounts/src/`](../packages/pets-and-mounts/src/)
-- Plan that produced v0: [`/Users/nicholasosto/.claude/plans/can-you-use-the-ticklish-island.md`](../.claude/plans/can-you-use-the-ticklish-island.md)
 - Adding-a-package SOP: [`docs/sops/adding-a-package.md`](sops/adding-a-package.md)

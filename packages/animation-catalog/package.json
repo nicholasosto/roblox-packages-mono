@@ -5,14 +5,17 @@
   "main": "out/init.lua",
   "types": "out/index.d.ts",
   "files": [
-    "out"
+    "out",
+    "!out/catalog.overrides.*",
+    "!out/tsconfig.tsbuildinfo"
   ],
   "scripts": {
     "build": "rbxtsc",
     "watch": "rbxtsc -w",
     "clean": "rm -rf out",
-    "sync": "tsx scripts/sync-from-sources.ts",
-    "validate-catalog": "tsx scripts/validate-catalog.ts"
+    "sync": "node scripts/sync-from-sources.ts",
+    "validate-catalog": "node scripts/validate-catalog.ts",
+    "test:catalog": "node --test scripts/catalog.test.mjs"
   },
   "peerDependencies": {
     "@rbxts/services": "^1.5.0"

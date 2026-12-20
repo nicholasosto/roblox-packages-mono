@@ -11,9 +11,6 @@ interface StatusBadgeProps {
  * StatusBadge — Cross-platform component (Roblox implementation)
  *
  * Compact status indicator with colored background, border, and uppercase label.
- * Visually matches the web StatusBadge in @trembus/ui-library.
- *
- * Web equivalent: packages/ui-library/src/components/StatusBadge.tsx
  */
 function StatusBadge({ status, size = "sm" }: StatusBadgeProps) {
 	const intent = getIntent(status);

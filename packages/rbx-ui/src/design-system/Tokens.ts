@@ -1,9 +1,6 @@
 /**
  * Trembus Design Tokens — Tactical Futurism
- * X-COM precision + Fallout warmth + philosophical depth
- *
- * These values are the single source of truth for the cross-platform
- * design system. Web equivalent: packages/ui-library/src/theme/tokens.css
+ * Shared colors, fonts, spacing and sizes for the Roblox components.
  */
 
 // ── Color Helpers ───────────────────────────────────────────

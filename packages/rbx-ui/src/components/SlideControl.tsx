@@ -4,8 +4,6 @@
  * A general-purpose slider/range input with drag thumb + click-to-jump.
  * Uses manual input handling (InputBegan/InputChanged/InputEnded) for
  * drag interaction — UIDragDetector conflicts with React's position control.
- *
- * Web equivalent: packages/ui-library/src/components/SlideControl.tsx
  */
 
 import React, { useState, useRef, useEffect } from "@rbxts/react";

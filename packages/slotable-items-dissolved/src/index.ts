@@ -1,7 +1,5 @@
-// ─── @trembus/slotable-items: Barrel Exports ─────────────────────────────────
-// OPEN-TAXONOMY REVAMP (ADR 0005): every pre-revamp export name is preserved (slot
-// routing functions are simply re-homed to the registry module); the new Category
-// Registry API + open-loadout helpers are added at the end of their sections.
+// Public exports for @trembus/slotable-items-dissolved.
+// Slot routing uses the category registry.
 
 // ── Foundation Types ─────────────────────────────────────────────────────────
 export {

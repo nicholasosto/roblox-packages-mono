@@ -1,8 +1,7 @@
 // ─── Pet follow behavior — physics-based, NOT Humanoid:MoveTo ───────────────
 //
-// Brain-scar: Humanoid:MoveTo has an 8-second hard timeout and chops cleanly
-// when the target is too far. AlignPosition + AlignOrientation gives smooth,
-// tunable following without manual repath chaining.
+// AlignPosition and AlignOrientation keep the pet near its owner without
+// repeatedly issuing Humanoid:MoveTo commands.
 //
 // Two attachments per binding:
 //   - petAttachment on pet's HumanoidRootPart

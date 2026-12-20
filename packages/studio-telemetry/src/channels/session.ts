@@ -2,8 +2,7 @@ import { RunService, Stats } from '@rbxts/services';
 import { enqueue } from '../http/client';
 import { registerPoll } from '../util/polling';
 
-// Liveness, not metrics — 5s keeps the "Studio now" card fresh while staying featherweight
-// (the payload is five scalar fields).
+// Report session liveness every five seconds.
 const SESSION_INTERVAL = 5;
 
 // os.clock() is monotonic — right for durations, unlike os.time().

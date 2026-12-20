@@ -2,7 +2,6 @@
 //
 // Every remote-event handler that consumes pet/mount data from a client MUST
 // pass the payload through one of these checkers before trusting it.
-// Brain-scar: "Not validating network input server-side — clients can send anything."
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { t } from "@rbxts/t";

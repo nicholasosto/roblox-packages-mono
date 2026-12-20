@@ -3,8 +3,6 @@
  *
  * A draggable window container with title bar, close button, content area,
  * and optional footer. Uses UIDragDetector for native drag support.
- *
- * Web equivalent: packages/ui-library/src/components/WindowPanel.tsx
  */
 import React from "@rbxts/react";
 import {

@@ -1,9 +1,7 @@
 import { HttpService } from '@rbxts/services';
 import type { TelemetryEnvelope } from '../types/messages';
 
-// The local collector (tools/telemetry-collector.mjs in the Roblox-Development-Studio space).
-// Port 4320 is deliberate: beside the previews server's 4319, and clear of the retired
-// soul-steel dashboard's 3001. Endpoint configurability is pipeline M4.
+// Studio sends batches to a collector on the same machine.
 const BASE_URL = 'http://127.0.0.1:4320';
 const TELEMETRY_ENDPOINT = `${BASE_URL}/api/studio-telemetry`;
 

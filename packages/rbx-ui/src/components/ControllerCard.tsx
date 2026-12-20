@@ -3,8 +3,6 @@
  *
  * Displays a single Flamework controller with its network connections,
  * associated components, and dependencies.
- *
- * Web equivalent: packages/ui-library/src/components/ControllerCard.tsx
  */
 import React, { useState } from "@rbxts/react";
 import {

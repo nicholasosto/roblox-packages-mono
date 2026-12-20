@@ -1,9 +1,7 @@
 // ─── Inventory Model: Item Catalog ────────────────────────────────────────────
 //
-// The model needs exactly one thing from a catalog: whether an id is real, so that
-// reconcile can drop ids that no longer exist. Item CONTENT is game-specific and
-// deliberately not shipped here (repo convention 5) — a consuming game builds its
-// own catalog and hands it in.
+// Each game supplies its own catalog. Reconciliation checks membership to
+// remove item IDs that no longer exist.
 
 import type { ItemDefinition, ItemId, RgbTriple } from "./types";
 
@@ -27,9 +25,7 @@ function cloneDefinition(definition: ItemDefinition): ItemDefinition {
 }
 
 /**
- * Build a catalog from a definition list. Later entries win on duplicate ids, and
- * every read returns a clone — the Luau prototype asserted that guarantee in its
- * test suite ("Item definitions must be cloned") and it carries over intact.
+ * Later entries win on duplicate IDs. Each read returns a defensive copy.
  */
 export function createCatalog(definitions: readonly ItemDefinition[]): ItemCatalog {
   const byId = new Map<ItemId, ItemDefinition>();

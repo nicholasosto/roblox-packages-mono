@@ -6,7 +6,7 @@
  *
  * Copy this into your game's src/client/controllers/ directory and adjust as needed.
  *
- * Pattern (from the original soul-steel integration): the controller leaves
+ * The controller leaves
  * Roblox's default camera in charge until something acquires a lock-on target,
  * then hands control to the state machine's follow state. Shake effects work
  * in BOTH modes — while the default camera runs, the shake offset is composed

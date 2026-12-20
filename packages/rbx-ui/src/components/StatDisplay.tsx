@@ -3,8 +3,6 @@
  *
  * A generic stat display panel with optional modifier mode (+/- buttons
  * for point allocation). Supports any array of named stats.
- *
- * Web equivalent: packages/ui-library/src/components/StatDisplay.tsx
  */
 
 import React from "@rbxts/react";

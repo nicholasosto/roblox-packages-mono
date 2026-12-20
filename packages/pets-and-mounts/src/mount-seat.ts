@@ -1,8 +1,8 @@
 // ─── Mount seat behavior — VehicleSeat + network ownership handoff ──────────
 //
-// Brain rules:
+// Network ownership during a ride
 //   1. On Occupant change to the owning player, call SetNetworkOwner(player)
-//      so steering inputs have zero round-trip latency.
+//      to let the rider simulate steering locally.
 //   2. On dismount, call SetNetworkOwnershipAuto() explicitly — do not rely
 //      on default behavior.
 //   3. Validate occupant is the expected owner before handoff. A non-owner

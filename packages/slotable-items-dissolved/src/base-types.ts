@@ -113,9 +113,8 @@ export function canItemFitInSlot(
 }
 
 /**
- * Get the category of a slot type string. Deduplicated with `getSlotCategory` (both wrap
- * the registry's `getCategoryForSlot`); retains the historical "Equipment" fallback for
- * drop-in cutover. New code should prefer `getCategoryForSlot` (undefined on unknown).
+ * Returns "Equipment" for unknown slots for compatibility. Use
+ * `getCategoryForSlot` to receive undefined for an unknown slot.
  */
 export function getSlotCategoryFromSlotType(slotType: string): SlotCategoryKey {
   return getCategoryForSlot(slotType) ?? "Equipment";

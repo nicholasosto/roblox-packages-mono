@@ -1,15 +1,13 @@
 // ─── Inventory Model: Positional Backpack ─────────────────────────────────────
 //
-// Pure functions over an immutable BackpackState. No engine calls, no services, no
-// mutation of inputs — every operation returns fresh storage. Ported from the Studio
-// UI lab's InventoryModel.luau, whose result-code vocabulary is preserved verbatim
-// so the lab's existing drag harness keeps asserting against a live implementation.
+// Operations return fresh storage and keep the input state intact.
+// Result codes describe each move for callers and tests.
 
 import type { ItemCatalog } from "./catalog";
 import type { BackpackState, ItemId, MoveResult, SlotNumber } from "./types";
 import { EMPTY_SLOT } from "./types";
 
-/** Default capacity, matching the Studio prototype's 6-slot grid. */
+/** Default number of slots in a backpack. */
 export const DEFAULT_CAPACITY = 6;
 
 function emptySlots(capacity: number): ItemId[] {

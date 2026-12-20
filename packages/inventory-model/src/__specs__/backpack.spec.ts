@@ -1,9 +1,4 @@
 // ─── Inventory Model: Spec Suite ──────────────────────────────────────────────
-//
-// The first eight groups are a faithful port of the Studio UI lab's
-// InventoryModel_Test.luau — same fixtures, same assertions, same guarantees — so a
-// regression here is a regression against the behaviour that was proven in-Studio.
-// The remaining groups cover surface the Luau original had no way to express.
 
 import { describe, it, expect, expectEqual } from "./harness";
 import type { ItemDefinition, ItemId } from "../types";
@@ -29,8 +24,7 @@ import {
 export const SPEC_MODULE = "inventory-model/backpack";
 
 // ── Fixtures ──────────────────────────────────────────────────────────────────
-// Game content lives in the spec, not in src/ (repo convention 5). These four are
-// the lab prototype's demo items, kept identical so the ported assertions still bite.
+// These items belong to the test fixture.
 
 const DEFINITIONS: readonly ItemDefinition[] = [
   { id: "iron-sword", name: "Iron Sword", icon: "⚔️", rarity: "Common", rarityColor: [180, 180, 190] },
@@ -50,12 +44,11 @@ const DEFAULT_LAYOUT: readonly ItemId[] = [
   EMPTY_SLOT,
 ];
 
-/** The lab's starting inventory, rebuilt through the public API. */
+/** Rebuild the starting inventory through the public API. */
 function defaultBackpack() {
   return reconcile({ slots: DEFAULT_LAYOUT }, CATALOG, DEFAULT_CAPACITY);
 }
 
-// ── Ported from InventoryModel_Test.luau ──────────────────────────────────────
 
 describe("default inventory", () => {
   it("has the prototype's six slots and starting layout", () => {

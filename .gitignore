@@ -1,6 +1,8 @@
 node_modules
 out/
 .claude/settings.local.json
+.claude/launch.json
+.claude/settings.json
 *.rbxl
 *.rbxlx
 *.rbxm

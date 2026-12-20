@@ -1,8 +1,5 @@
-// ─── Openness Acceptance Test (ADR 0005 definition-of-done) ───────────────────
-// Proves a CONSUMER can register a brand-new slot category ("Tower") and
-// equip/query it through the package's generic API with ZERO package edits.
-// Compiled as part of the dissolved build to verify the open contract typechecks;
-// relocate to examples/ for the clean package (it is not part of the public API).
+// Register a custom Tower slot category, equip an item and query it through
+// the public API. This example runs outside the library build.
 
 import {
   registerSlotCategory,
@@ -13,8 +10,8 @@ import {
   findItemByGuid,
   countItemsInCategory,
   getItemsByCategory,
-} from "./index";
-import type { BaseSlotableInstance, UnifiedLoadout, UnifiedInventorySnapshot } from "./index";
+} from "../src/index";
+import type { BaseSlotableInstance, UnifiedLoadout, UnifiedInventorySnapshot } from "../src/index";
 
 // 1. Register a brand-new category. No package source file was edited to add it.
 registerSlotCategory({

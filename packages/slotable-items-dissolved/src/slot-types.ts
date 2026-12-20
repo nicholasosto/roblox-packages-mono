@@ -18,11 +18,8 @@ export const SLOT_CATEGORY_KEYS = [
 ] as const;
 
 /**
- * A slot category key. **Open** — built-ins are in SLOT_CATEGORY_KEYS, but a consuming
- * game may register additional categories (e.g. "Tower", "Pet", "Mount") at boot, so the
- * type is the widened `string`. (Was a closed 5-member union pre-revamp; widened per
- * ADR 0005. The package's own `StatModifiers` already uses this stringly-typed,
- * consumers-cast philosophy.)
+ * SLOT_CATEGORY_KEYS lists built-in categories. Games can register additional
+ * string keys at startup.
  */
 export type SlotCategoryKey = string;
 
@@ -51,9 +48,7 @@ export type ConsumableSlotKey = (typeof CONSUMABLE_SLOT_KEYS)[number];
 // ── Universal Slot Type ───────────────────────────────────────────────────────
 
 /**
- * Any slot key. **Open** — built-in slot keys are statically typed per category above;
- * this widened `string` form lets game-registered categories define their own slot keys.
- * (Was a closed 5-way union pre-revamp; widened per ADR 0005.)
+ * Games can define additional slot keys alongside the built-in literal unions.
  */
 export type UniversalSlotTypeKey = string;
 

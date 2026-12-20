@@ -17,10 +17,8 @@ function attrNumber(inst: Instance, name: string): number | undefined {
 }
 
 /**
- * Snapshot the decision-0008 in-place ledger: UIStudio.Catalog entry attributes,
- * the UIMockups kit inventory, and every GenerationManifest value. All lookups are
- * FindFirstChild-guarded — in a place without the ledger (e.g. Part Textures) this
- * posts empty arrays, which is an honest "no catalog here".
+ * Collect UIStudio.Catalog entries, UIMockups kits and GenerationManifest values.
+ * Missing folders produce empty arrays.
  */
 function collectCatalog(): void {
   const catalog: CatalogEntry[] = [];

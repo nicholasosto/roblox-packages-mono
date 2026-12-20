@@ -24,10 +24,9 @@ export interface KindValidationIssue {
 export type ItemKindCapability = "StatModifiable" | "PassiveGranting" | "AbilityGranting" | "Stackable";
 
 /**
- * Declares a kind of item. Built-ins register these at module load (see built-ins.ts);
- * games register their own at boot. `TCatalog`/`TInstance` give callers full typing at
- * the registration site; the registry stores them base-typed (the package's standard
- * consumers-cast idiom — see ADR 0005).
+ * Built-in kinds register when the module loads. Games can register additional
+ * kinds at startup. Callers specify catalog and instance types at registration.
+ * The registry stores their base types.
  */
 export interface ItemTypeDefinition<
   TCatalog extends BaseSlotableCatalogEntry = BaseSlotableCatalogEntry,
@@ -124,10 +123,8 @@ export function createInstanceForEntry(
   return kind.createInstance(entry, guid, ownerUserId, quantity);
 }
 
-// ── Typed opt-in helper (Tier 3 ergonomics) ───────────────────────────────────
-// Generics stay LOCAL to the call — they never leak into UnifiedLoadout / the
-// persistence slice / operation signatures (respecting ADR 0005's rejection of a
-// fully-generic UnifiedInventory<TCategories>).
+// These helpers keep type parameters local to the call. Loadouts, persistence
+// and inventory operations retain their shared interfaces.
 
 export interface TypedKindHelpers<
   TCatalog extends BaseSlotableCatalogEntry,

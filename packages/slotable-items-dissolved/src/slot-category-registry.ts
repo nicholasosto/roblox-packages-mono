@@ -102,8 +102,8 @@ export function getCategoryForSlot(slotKey: string): string | undefined {
 // ── Routing / Compatibility (registry-backed; one implementation) ─────────────
 
 /**
- * Slot key → category key. Preserves the historical "Equipment" fallback so cutover
- * is drop-in; new code should prefer `getCategoryForSlot` (undefined on unknown).
+ * Retains the "Equipment" fallback. Use `getCategoryForSlot` to distinguish
+ * unknown slots.
  */
 export function getSlotCategory(slotType: UniversalSlotTypeKey): SlotCategoryKey {
   return getCategoryForSlot(slotType) ?? "Equipment";

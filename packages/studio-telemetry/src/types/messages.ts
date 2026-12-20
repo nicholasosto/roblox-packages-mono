@@ -1,9 +1,6 @@
 /**
- * Telemetry message types sent from the Studio plugin to the local collector
- * (tools/telemetry-collector.mjs in the Roblox-Development-Studio space).
- * The `catalog` channel mirrors the in-place ledger contract from decision
- * 0008-studio-native-lab-lane (UIStudio.Catalog attributes + UIMockups kits +
- * GenerationManifest values).
+ * The Studio plugin sends telemetry to a local collector. The catalog channel
+ * reports UIStudio.Catalog entries, UIMockups kits and GenerationManifest values.
  */
 
 /** Console log payload (matches existing StudioLogPayload) */
@@ -51,7 +48,7 @@ export interface CatalogEntry {
   variants?: string;
   generatedBy?: string;
   harnessVersion?: number;
-  /** Child count of the entry — 0 means the registry slot has no template yet (CF-3 signal). */
+  /** Child count of the entry — 0 means the registry slot has no template yet. */
   templates: number;
 }
 
@@ -69,7 +66,7 @@ export interface ManifestInfo {
   value: string;
 }
 
-/** The lab ledger snapshot (decision 0008 contract v1). */
+/** Snapshot of the UI catalog, kits and manifests. */
 export interface CatalogPayload {
   /** game.Name — often the unhelpful "Place1" in Edit mode; placeId is the stable identity. */
   place: string;

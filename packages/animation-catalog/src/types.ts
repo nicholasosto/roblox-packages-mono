@@ -1,9 +1,4 @@
-// ─── @trembus/animation-catalog: Type Schema ────────────────────────────────
-//
-// Schema for animation catalog entries. Aligned with TGL ANI CAT introduced in
-// asset-conventions taxonomy.yaml v1.3.0. See:
-//   - documents/conventions/animations-pipeline.md (Soul-Steel-Official project)
-//   - skills/asset-conventions/templates/taxonomy.yaml (vault, library.sub_codes Animation block)
+// Public animation catalog types. See the package README for input formats.
 
 /** Lifecycle state of a catalog entry. */
 export type AnimationStatus =
@@ -20,7 +15,7 @@ export type RigCompat =
   | "MCH_Swarmer"
   | "CRE_Skeleton";
 
-/** TGL domain values (aligned with taxonomy.yaml library.domains). */
+/** Domains supported by the catalog. */
 export type Domain =
   | "shared"
   | "blood"
@@ -29,7 +24,7 @@ export type Domain =
   | "robotic"
   | "fateless";
 
-/** Animation SUB codes from taxonomy.yaml v1.3.0. */
+/** Animation subcategory codes. */
 export type AnimSub =
   | "CST"  // Cast — windup/cast pose
   | "CMB"  // Combat — melee strike
@@ -66,13 +61,13 @@ export interface AnimationCatalogEntry {
   /** Full Roblox asset reference. e.g. "rbxassetid://507767714" */
   readonly assetId: string;
 
-  /** TGL upload name on Creator Hub. e.g. "ANI_CMB_PunchLeft_FNL" */
+  /** Creator Hub upload name, for example "ANI_CMB_PunchLeft_FNL". */
   readonly tglName: string;
 
   /** Always "ANI" (kept literal for filtering/lint clarity). */
   readonly cat: "ANI";
 
-  /** Functional bucket per taxonomy.yaml v1.3.0. */
+  /** Functional animation category. */
   readonly sub: AnimSub;
 
   /** Domain ownership (shared = neutral; domain-tagged = signature animation). */
@@ -93,9 +88,9 @@ export interface AnimationCatalogEntry {
   /** Lifecycle state (see AnimationStatus). */
   readonly status: AnimationStatus;
 
-  /** Free-form tags for cross-cutting traits. e.g. ["dbz-style", "steel-city-m4", "scratch"] */
+  /** Optional labels such as "melee" or "looping". */
   readonly tags?: readonly string[];
 
-  /** Free-form notes (rationale, known caveats, links to triage rows). */
+  /** Optional public usage notes. */
   readonly notes?: string;
 }

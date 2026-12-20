@@ -1,8 +1,7 @@
 /**
  * Status → Color Intent Mapping
  *
- * Shared between web and Roblox. Maps 70+ status strings to 6 color intents.
- * Web equivalent: STATUS_COLORS in @trembus/ui-library StatusBadge.tsx
+ * Maps status strings to color intents for badges.
  */
 import { ColorIntent } from "./Tokens";
 
@@ -42,7 +41,7 @@ export const STATUS_INTENT_MAP: Record<string, ColorIntent> = {
 	dream: "accent",
 	trace: "neutral",
 
-	// Chip Factory lifecycle
+	// Release state
 	released: "success",
 
 	// Pipeline stages

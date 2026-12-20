@@ -1,10 +1,7 @@
 // ─── Inventory Model: Core Types ──────────────────────────────────────────────
 //
-// SLOT NUMBERING. Slot numbers in this package's public API are 1-BASED, matching
-// the domain ("slot 1"), the Studio harness attribute vocabulary
-// (`TestId = "inventory.slot.1.drag"`), and the Luau prototype this model was
-// ported from. `BackpackState.slots` is the raw 0-indexed storage array — slot N
-// lives at `slots[N - 1]`. Read through `getSlot()` rather than indexing directly.
+// Public slot numbers start at 1. Slot N lives at BackpackState.slots[N - 1].
+// Use getSlot() to read an item by its slot number.
 
 /** Catalog identity of an item. The empty string is the canonical "no item" value. */
 export type ItemId = string;
@@ -19,9 +16,7 @@ export type SlotNumber = number;
 export type RgbTriple = readonly [number, number, number];
 
 /**
- * A catalog entry. Presentation fields (`icon`, `rarityColor`) live here because the
- * prototype carried them, but the model itself only ever reads `id` — everything else
- * is passed through untouched for a view layer to interpret.
+ * The model reads the item ID and passes presentation fields through to the view.
  */
 export interface ItemDefinition {
   readonly id: ItemId;
@@ -33,9 +28,8 @@ export interface ItemDefinition {
 
 // ── Result Codes ──────────────────────────────────────────────────────────────
 //
-// These string values are a COMPATIBILITY SURFACE, not an implementation detail:
-// the Studio UI lab writes them to `ScreenGui.LastDragResult` and its harness
-// asserts on them. Renaming one silently breaks that QA channel — add, don't rename.
+// Callers rely on these exact strings. Preserve existing result codes when
+// adding new cases.
 
 export type MoveSuccessCode = "INVENTORY_MOVED" | "INVENTORY_SWAPPED";
 

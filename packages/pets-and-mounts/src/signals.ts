@@ -2,7 +2,7 @@
 //
 // Module-level signals so consumers can subscribe once at startup and avoid
 // the "mount-after-fire" race where a server-fired event arrives before a
-// React subscriber renders. Brain-scar: [[Mount-After-Fire Race Pattern]].
+// React subscriber renders.
 // ─────────────────────────────────────────────────────────────────────────────
 
 import Signal from "@rbxts/signal";

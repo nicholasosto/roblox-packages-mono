@@ -4,8 +4,6 @@
  * An immersive game-style panel with multi-layer background, decorative
  * header with separator, overlaid close button, and optional footer.
  * Inspired by EpicUI BaseFrame panel structure, using Trembus design tokens.
- *
- * Web equivalent: packages/ui-library/src/components/GamePanel.tsx
  */
 import React from "@rbxts/react";
 import {
