@@ -2,7 +2,7 @@
   "name": "@trembus/persistent-data",
   "version": "0.1.0",
   "description": "Type-safe player data persistence for roblox-ts games, wrapping @rbxts/profile-store",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

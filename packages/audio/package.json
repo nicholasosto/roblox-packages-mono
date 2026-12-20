@@ -2,7 +2,7 @@
   "name": "@trembus/audio",
   "version": "0.1.0",
   "description": "Unified audio manager for roblox-ts games — SFX, music, volume control, and crossfading",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

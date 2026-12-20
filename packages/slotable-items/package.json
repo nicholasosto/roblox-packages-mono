@@ -2,7 +2,7 @@
   "name": "@trembus/slotable-items",
   "version": "0.1.0",
   "description": "Unified RPG inventory system for roblox-ts — item types, slot management, loadouts, and network operations",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

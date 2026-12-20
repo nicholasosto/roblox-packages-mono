@@ -2,7 +2,7 @@
   "name": "@trembus/rbx-ui",
   "version": "0.1.0",
   "description": "Roblox React UI component library — design tokens, atoms, molecules, organisms, and screen-level game UIs",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

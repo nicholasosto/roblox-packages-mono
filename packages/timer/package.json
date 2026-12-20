@@ -2,7 +2,7 @@
   "name": "@trembus/timer",
   "version": "0.1.0",
   "description": "Framework-agnostic timer system for roblox-ts — state machine, formatting, thresholds, and global signal bus",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

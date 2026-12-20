@@ -2,7 +2,7 @@
   "name": "@trembus/stats",
   "version": "0.1.0",
   "description": "Two-tier stat system for roblox-ts — primary attributes, derived stats, resource pools, and persistence slice",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

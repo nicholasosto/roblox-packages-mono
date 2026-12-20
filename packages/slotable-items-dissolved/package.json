@@ -2,7 +2,7 @@
   "name": "@trembus/slotable-items-dissolved",
   "version": "0.2.0-rc.0",
   "description": "Inventory and loadouts with extensible item kinds and slot categories for roblox-ts",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

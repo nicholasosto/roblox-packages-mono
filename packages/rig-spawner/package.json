@@ -2,7 +2,7 @@
   "name": "@trembus/rig-spawner",
   "version": "0.1.0",
   "description": "Rig catalog and spawn service for character rigs in roblox-ts games",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

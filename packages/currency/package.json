@@ -2,7 +2,7 @@
   "name": "@trembus/currency",
   "version": "0.1.0",
   "description": "Currency system for roblox-ts — open registry, pure transactions, Wallet runtime, and composable persistence slice",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

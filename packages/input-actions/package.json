@@ -2,7 +2,7 @@
   "name": "@trembus/input-actions",
   "version": "0.1.0",
   "description": "Framework-agnostic multi-device input architecture for roblox-ts — Actions (logical names), Contexts (priority-stacked binding sets), and a Bus (signal-based event fan-out). KBM + Gamepad + Touch, multi-key chord support, modal sink contexts.",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

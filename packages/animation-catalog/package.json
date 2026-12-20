@@ -2,7 +2,7 @@
   "name": "@trembus/animation-catalog",
   "version": "0.1.0",
   "description": "Typed composable animation catalog for roblox-ts — logical names → catalog entries with assetId, rig compatibility, length, priority, and status",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out",

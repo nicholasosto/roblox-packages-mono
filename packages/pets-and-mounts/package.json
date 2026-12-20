@@ -2,7 +2,7 @@
   "name": "@trembus/pets-and-mounts",
   "version": "0.1.0",
   "description": "Pet and mount summoning, follow behavior, ride mechanics, and ownership persistence for roblox-ts games",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

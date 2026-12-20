@@ -2,7 +2,7 @@
   "name": "@trembus/status-effects",
   "version": "0.1.0",
   "description": "Generic status effect system for roblox-ts — shields, damage calcs, buff tracking, effect aggregation",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

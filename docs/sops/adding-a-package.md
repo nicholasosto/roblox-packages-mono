@@ -70,11 +70,29 @@ file list. Look for omitted modules, compiler metadata such as
 `tsconfig.tsbuildinfo`, and unintended files. Run focused tests for the
 public API. For the example above, check positive, zero and negative inputs.
 
-**Watch the file extension.** Existing library manifests declare
-`out/init.lua`, while the current compiler emits `out/init.luau`. A folder
-mount can load successfully even when the declared entry file is missing.
-Resolve any mismatch and test the packed library in a clean consumer before
-release.
+The current compiler emits `out/init.luau` for the runtime and
+`out/index.d.ts` for declarations. A folder mount can work even when the
+declared entry file is missing. Before release, install the packed archive
+and its required peers in a clean consumer outside the workspace. From
+that consumer, check the installed paths without executing Luau in Node.
+
+```sh
+node <<'NODE'
+const assert = require("node:assert/strict")
+const fs = require("node:fs")
+const path = require("node:path")
+const name = "@trembus/example-library"
+const dir = path.dirname(require.resolve(name + "/package.json"))
+const pkg = require(path.join(dir, "package.json"))
+assert.equal(require.resolve(name), path.join(dir, pkg.main))
+for (const entry of [pkg.main, pkg.types]) {
+  assert.ok(fs.statSync(path.join(dir, entry)).isFile(), entry)
+}
+NODE
+```
+
+Import a value from the package by name and use it in a roblox-ts build.
+Repeat with and without any optional peer.
 
 ## 4. Check a local consumer
 

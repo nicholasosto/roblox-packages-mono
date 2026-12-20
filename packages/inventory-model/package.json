@@ -2,7 +2,7 @@
   "name": "@trembus/inventory-model",
   "version": "0.1.0",
   "description": "Positional backpack model — ordered slots, catalog-driven reconcile, and pure move/swap transactions with a stable result-code vocabulary",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"

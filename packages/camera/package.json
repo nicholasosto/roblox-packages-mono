@@ -2,7 +2,7 @@
   "name": "@trembus/camera",
   "version": "0.1.0",
   "description": "State-machine camera system for roblox-ts games — follow, orbit, fixed, free-cam, and cinematic states with smooth transitions and shake presets",
-  "main": "out/init.lua",
+  "main": "out/init.luau",
   "types": "out/index.d.ts",
   "files": [
     "out"
